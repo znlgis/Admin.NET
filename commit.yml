@@ -3,60 +3,21 @@ branches: {
   }
 fileChange:
   /Admin.NET:
-    newFile: !uuid '2c3865f7d57ca2a5c0a16988f96af9f25b862453'
-    oldFile: !uuid '2ae178e6d2aea4decaedd69a22b8155aa5be77ad'
+    newFile: !uuid '4fda0ec02c82690559c48b51e2885cbea86a621a'
+    oldFile: !uuid '2c3865f7d57ca2a5c0a16988f96af9f25b862453'
   /Admin.NET/Admin.NET.Core:
-    newFile: !uuid '37494f4cd9fe1c13409099cd725803cd456d9f8c'
-    oldFile: !uuid 'd7096bd68a3efddc57563d10f9d026f9243c3948'
-  /Admin.NET/Admin.NET.Core/SeedData:
-    newFile: !uuid '0aada5bb2b6d069901f4226e5946f8285eac295e'
-    oldFile: !uuid '19331b2efd55c8012cd5b988f4e36daeef7dcfe5'
-  /Admin.NET/Admin.NET.Core/SeedData/SysDictDataSeedData.cs:
-    newFile: !uuid '948336218833d57afc4936160a140e9246aa38d0'
-    oldFile: !uuid '0b71790ec1261238b6020dde574e57b64a1c7eb2'
+    newFile: !uuid 'b038007d1c63324bba365c5b3d541b709ddb2b87'
+    oldFile: !uuid '37494f4cd9fe1c13409099cd725803cd456d9f8c'
   /Admin.NET/Admin.NET.Core/Service:
-    newFile: !uuid '8fe3251298472a01bbf5c75f8cfbd8cbe9395eaf'
-    oldFile: !uuid '350f871b0f7c323da7315733059ba69adf97f084'
-  /Admin.NET/Admin.NET.Core/Service/APIJSON:
-    newFile: !uuid 'dcc5c45179fdc77e9ae20cf69b35938b11e9da75'
-    oldFile: !uuid 'ec6a4dbf2f79d761c83603e5e2adf56876bdd2c4'
-  /Admin.NET/Admin.NET.Core/Service/APIJSON/用例APIFOX.json:
-    newFile: !uuid '5b48a4e9c711b797aa9089ca54b743a983cc5fde'
-    oldFile: !uuid 'b000e180c09b35b8fa35009ce4db9384c8247239'
-  /Admin.NET/Admin.NET.Core/Service/CodeGen:
-    newFile: !uuid 'c3e7cb9ed6afb7a1b56c8c4cbcc2d2694ed86ab6'
-    oldFile: !uuid 'a15920c7e9f4b7f3d3db10eeeaf6d6d5f0cae3c3'
-  /Admin.NET/Admin.NET.Core/Service/CodeGen/CustomViewEngine.cs:
-    newFile: !uuid 'd935511f40ef131baa5ff937b1b4657be57668b4'
-    oldFile: !uuid '9a10a59b9adfd825a854c63524110f62728e765e'
-  /Admin.NET/Admin.NET.Core/Service/CodeGen/SysCodeGenConfigService.cs:
-    newFile: !uuid '44e42cd855914b4a8aed68270728258f75fa58d7'
-    oldFile: !uuid '09c1cb3148ab87dcf9143405dba63b30b6d0ca04'
-  /Admin.NET/Admin.NET.Core/Service/CodeGen/SysCodeGenService.cs:
-    newFile: !uuid 'd5d5793353e06ef090d7fb54fd1c842ffd30ff4e'
-    oldFile: !uuid '5c70d2e6b84687797ab905dbb6c0f350940d52ec'
-  /Admin.NET/Admin.NET.Core/Service/File:
-    newFile: !uuid 'e097fb6b7cab711125deb1d556a4a28d50016585'
-    oldFile: !uuid 'fa789766d563c3576082d729daded264780b35d5'
-  /Admin.NET/Admin.NET.Core/Service/File/Dto:
-    newFile: !uuid '95bcd28eb30cbe4c81309fca1e6b7e66699e3db2'
-    oldFile: !uuid '208e1062c9229fe0a93f8bab574854f50eeef1c7'
-  /Admin.NET/Admin.NET.Core/Service/File/Dto/FileInput.cs:
-    newFile: !uuid '9cc37f5e0d2c132394f485cd1d58804e65586aca'
-    oldFile: !uuid '51f49e54ad5906980f8ca28f1aa432e0cb884bd3'
-  /Admin.NET/Admin.NET.Core/Service/Menu:
-    newFile: !uuid '0ee6da44f079e2f50c367a016223c58f09400ba6'
-    oldFile: !uuid '4ee3d23ed057ae8a204cf2fff157d70c617fb435'
-  /Admin.NET/Admin.NET.Core/Service/Menu/SysMenuService.cs:
-    newFile: !uuid '17510f45b43bb29211b8fbc947711a3eb2cc7f17'
-    oldFile: !uuid '4be438fada521b932139af349c27753b8a21106f'
-  /Admin.NET/Admin.NET.Core/Service/Tenant:
-    newFile: !uuid '52f34d809ca6ee852e87dd8984919561fa3e50cc'
-    oldFile: !uuid 'd6e93cefa9e25b8978a8ce9d64daf384d1ff6b5a'
-  /Admin.NET/Admin.NET.Core/Service/Tenant/SysTenantService.cs:
-    newFile: !uuid 'a9af1cdc820ad72f4cadfe3392daf4fc9d0a2792'
-    oldFile: !uuid '0a7e52ac477c2b7b79bdb4396596392c984b3f47'
-gitCommitId: !uuid '84b181e0d67865f46d3ebf2ab4275c63cdb0ec15'
+    newFile: !uuid '32b871a8d38c7e3839c8138c8c82ef41b75c8c33'
+    oldFile: !uuid '8fe3251298472a01bbf5c75f8cfbd8cbe9395eaf'
+  /Admin.NET/Admin.NET.Core/Service/Config:
+    newFile: !uuid '02a5d4b70a56844096fa1dcd99ecba7db928b044'
+    oldFile: !uuid '99b2bb786af05df18869bd57aafe833739123605'
+  /Admin.NET/Admin.NET.Core/Service/Config/SysConfigService.cs:
+    newFile: !uuid '3e6db1fb41e6e72e15c3b22bef90a5737894c488'
+    oldFile: !uuid 'c7d643dcf007cfd9d447f2d357db75b8efca22e5'
+gitCommitId: !uuid 'a9ed2cd26191c8fab28653753e8dd4a9d84fbd29'
 renames: {
   }
-revisionId: 3056
+revisionId: 3057
