@@ -3,27 +3,27 @@ branches: {
   }
 fileChange:
   /Admin.NET:
-    newFile: !uuid 'e62a00b64f7ffdd645a991f45a65b9a4b2cb6c17'
-    oldFile: !uuid '68b164d3134fa107b1189683900150fa65d48946'
+    newFile: !uuid '6981e29012f671cb911d3e20f7f9e282dacebb12'
+    oldFile: !uuid 'e62a00b64f7ffdd645a991f45a65b9a4b2cb6c17'
   /Admin.NET/Admin.NET.Core:
-    newFile: !uuid '9428377841469ac342cd71f08d61d3fd203cfe94'
-    oldFile: !uuid '003b2e678fdd46a0f1f402cf7760657241bea178'
+    newFile: !uuid '7b32de61b8e216569dae4153a0176e0c4a1ad69b'
+    oldFile: !uuid '9428377841469ac342cd71f08d61d3fd203cfe94'
   /Admin.NET/Admin.NET.Core/Service:
-    newFile: !uuid '75eb2692300f59db782c182886840f9ca43c0818'
-    oldFile: !uuid 'e6e2ef156b5a170439cef25ee69b392ba849f36b'
-  /Admin.NET/Admin.NET.Core/Service/Role:
-    newFile: !uuid 'ca5a0172549dfc09ba8b4da8556c571032b9087b'
-    oldFile: !uuid '7b2147ad53e7d82c5af2f389d582589a127550de'
-  /Admin.NET/Admin.NET.Core/Service/Role/Dto:
-    newFile: !uuid '8f5c950e0220d9c09bb30e6938f930b89024865d'
-    oldFile: !uuid '232888958c3f780cbdc3dc6b03b18fb2dbe6fb3c'
-  /Admin.NET/Admin.NET.Core/Service/Role/Dto/RoleMenuInput.cs:
-    newFile: !uuid '7c87f01d19b36ee6271a1961e2bff3ff3a1a10fa'
-    oldFile: !uuid 'cb3ef0e3fbb457fab88782a7f321a10d211b61d0'
-  /Admin.NET/Admin.NET.Core/Service/Role/SysRoleMenuService.cs:
-    newFile: !uuid 'f5d589124d74222a79343d3595e43289a331be60'
-    oldFile: !uuid 'b80b5ed85db59ad820acea6cb5df57d42e9a1881'
-gitCommitId: !uuid 'c34393744dbc7facaae7af3c7df40f00f21d7e06'
+    newFile: !uuid '72a1433639f8871f1ba1f5239e3c1e30aefb7f3f'
+    oldFile: !uuid '75eb2692300f59db782c182886840f9ca43c0818'
+  /Admin.NET/Admin.NET.Core/Service/Tenant:
+    newFile: !uuid 'a1e1b1d2482bca800920341a78cd4944b943a1e5'
+    oldFile: !uuid '52f34d809ca6ee852e87dd8984919561fa3e50cc'
+  /Admin.NET/Admin.NET.Core/Service/Tenant/Dto:
+    newFile: !uuid 'a070ae06840e962042a973fba793e05def93a55e'
+    oldFile: !uuid '44e2f343409e37de16a4641365739c8521c68161'
+  /Admin.NET/Admin.NET.Core/Service/Tenant/Dto/TenantInput.cs:
+    newFile: !uuid 'f0984a8e3b28cfe04c37043c370775e4ec85c327'
+    oldFile: !uuid 'b6c3e27bfd620b055feae0f4a94bc2bcec802f0b'
+  /Admin.NET/Admin.NET.Core/Service/Tenant/SysTenantService.cs:
+    newFile: !uuid '0366273ea7ce9704a330aa929f860cd41ac433e2'
+    oldFile: !uuid 'a9af1cdc820ad72f4cadfe3392daf4fc9d0a2792'
+gitCommitId: !uuid 'acc0a490a622917375ba9b1b9b53d771c1758bcc'
 renames: {
   }
-revisionId: 3059
+revisionId: 3060
