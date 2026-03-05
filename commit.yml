@@ -2,130 +2,22 @@
 branches: {
   }
 fileChange:
-  /Web:
-    newFile: !uuid '30d3eeb33242f8c7c96d13d1152277b79cec19c7'
-    oldFile: !uuid 'addb2d970fce754309772a05b733cd80d5c285be'
-  /Web/src:
-    newFile: !uuid 'b99abdde502c6189d21f361bdf4ca5075cf07990'
-    oldFile: !uuid '8f483bfaebd8fb29c90738314da49daf833b967e'
-  /Web/src/api-services:
-    newFile: !uuid '9f4fc4ae616d34bb4ee80ddb677a0ecf644f76d4'
-    oldFile: !uuid 'cf489561fbd5f98f97f28cc20e92b0783e30cfd3'
-  /Web/src/api-services/api.ts:
-    newFile: !uuid 'b2616e3f892a0c47fe7aaa837550614373728ab9'
-    oldFile: !uuid 'e26c86391ff07e21a9f332eac7fc79dcc07a6bfb'
-  /Web/src/api-services/apis:
-    newFile: !uuid 'e0cc72b07aac4df2285991adecb083bcb00b3775'
-    oldFile: !uuid 'aa96d97c32c68bd1a86e7fb66740279e1d300730'
-  /Web/src/api-services/apis/sys-code-gen-api.ts:
-    newFile: !uuid 'ca81eb9196ec7658910f36c4563ea27c9325d929'
-    oldFile: !uuid '2bf9923f09172fe93ec5739213dabec07ee360e7'
-  /Web/src/api-services/apis/sys-file-api.ts:
-    newFile: !uuid '758522b7e4ef4836f58f0a0351a0001813c51731'
-    oldFile: !uuid 'd7873d55375f0b3b43dc2b0f92e2d4c5be4ef625'
-  /Web/src/api-services/apis/sys-file-provider-api.ts:
-    newFile: !uuid '86328ae1f53c91c3f2b979f7d854d72e94e4d84e'
-    oldFile: null
-  /Web/src/api-services/apis/sys-sms-api.ts:
-    newFile: !uuid 'f617be7d6a154926d89624a56e137a7e0499aa7c'
-    oldFile: !uuid '1d4066ce376fda68f680e18eda94aa00bbcbd568'
-  /Web/src/api-services/models:
-    newFile: !uuid '9f7ff970937f873ca9a15c927eb32a485286190e'
-    oldFile: !uuid 'fc793f6a0357b00aef5fbe3cf3225ddfc131d58a'
-  /Web/src/api-services/models/add-dict-type-input.ts:
-    newFile: !uuid 'c85e4f8ab3ce408c91a3fad00f3998b308870e6d'
-    oldFile: !uuid 'f33dfc3a208532e2124880c8d8fcf43004a09af7'
-  /Web/src/api-services/models/add-file-provider-input.ts:
-    newFile: !uuid '90e59894086685e8d1ba58bc2a189bcbe9b672a1'
-    oldFile: null
-  /Web/src/api-services/models/add-sys-ldap-input.ts:
-    newFile: !uuid 'ad95e0756d69133a0db521cdec18cd42c577ddb8'
-    oldFile: !uuid '7bf934e11bf07a6d8d5316519d797bd2173ef7aa'
-  /Web/src/api-services/models/add-user-input.ts:
-    newFile: !uuid '6c1d3202c837c42b99e15b664e199139aec87a68'
-    oldFile: !uuid '77c683b7aac65f2c618a5a231e4ec74807cf5d1b'
-  /Web/src/api-services/models/admin-result-dictionary-string-list-sys-file-provider.ts:
-    newFile: !uuid 'd135492e1dc2c01cb90e0abcdc49693ea70d1845'
-    oldFile: null
-  /Web/src/api-services/models/admin-result-list-sys-file-provider.ts:
-    newFile: !uuid 'edfc6fde027d9a1b32cd32b63b77d94c87e63959'
-    oldFile: null
-  /Web/src/api-services/models/admin-result-sql-sugar-paged-list-sys-file-provider.ts:
-    newFile: !uuid '415f35d43809703979efd017ffb698846ac017e8'
-    oldFile: null
-  /Web/src/api-services/models/admin-result-sys-file-provider.ts:
-    newFile: !uuid '7817a74127de6e7f1e89b91836197616a77b8752'
-    oldFile: null
-  /Web/src/api-services/models/batch-enable-provider-input.ts:
-    newFile: !uuid '75e9cdf273373efffe96180c59500e4a1acafe96'
-    oldFile: null
-  /Web/src/api-services/models/delete-file-provider-input.ts:
-    newFile: !uuid '34fdf9c247faf721e622f7758702f9301a2f94e9'
-    oldFile: null
-  /Web/src/api-services/models/gender-enum.ts:
-    newFile: !uuid 'e48138486558c52262bb0b37db509ba57b0db4d7'
-    oldFile: !uuid '170584f1a546e1c0c898cac1676ecb71b80030da'
-  /Web/src/api-services/models/index.ts:
-    newFile: !uuid '388a6def1daaf013681051fda493d0f86bfc11a5'
-    oldFile: !uuid '0b95b35725fc5f6efe4a7d622d975f8b5013941b'
-  /Web/src/api-services/models/list-sys-lang-text-input.ts:
-    newFile: !uuid '626fc48cdd98861895f1d74690679fe7f222d913'
-    oldFile: !uuid '07fa6812ef5bb9556bd02fe10589dd6b7c966251'
-  /Web/src/api-services/models/login-output.ts:
-    newFile: !uuid 'a3b3ebe4cf980f2ce4e2a92c7eb2d7cfba43f1ca'
-    oldFile: !uuid 'ff7680d5a4ecffbe4629d3bacee582c1521feab7'
-  /Web/src/api-services/models/page-file-provider-input.ts:
-    newFile: !uuid '9377ddb48e3bd50ed02eaaff0703e80d204f44a6'
-    oldFile: null
-  /Web/src/api-services/models/role-menu-input.ts:
-    newFile: !uuid '6ea47cf10e9769103959939f54826ca9ef402e0b'
-    oldFile: !uuid 'babae82c8b839a7b48c5b990002247b1483cf2ae'
-  /Web/src/api-services/models/sql-sugar-paged-list-sys-file-provider.ts:
-    newFile: !uuid '1bfbaf8e3d371d8aa7c77f9c5872f5e6c9524f65'
-    oldFile: null
-  /Web/src/api-services/models/sys-file-provider.ts:
-    newFile: !uuid 'a6991d0838372f407a60793139cbc0c92587ae07'
-    oldFile: null
-  /Web/src/api-services/models/sys-file-upload-file-body.ts:
-    newFile: !uuid '96c34ec0b601849fba2bb767c3a239ad7e488390'
-    oldFile: !uuid '9b32f56296798cb903a3fe1c9ca73c56ef04414d'
-  /Web/src/api-services/models/sys-lang-text.ts:
-    newFile: !uuid '779df230140defdb31bff07a007cea6217523fe2'
-    oldFile: !uuid '014b0315aca1ac2bf913452c8edf14175739d827'
-  /Web/src/api-services/models/sys-ldap.ts:
-    newFile: !uuid '68c4fa4653845f509a42166a6a7da69f13069ff3'
-    oldFile: !uuid 'eea4d53ff9da8fa3959b6a77fc4eb2596865556f'
-  /Web/src/api-services/models/sys-menu.ts:
-    newFile: !uuid 'e65e0b5be31eac59d003f7628cb81aeb71a3434a'
-    oldFile: !uuid '5e6f3ba1d015688b4bd8e8e9c95d90a94742cb51'
-  /Web/src/api-services/models/sys-user.ts:
-    newFile: !uuid '4117ad120bd0a8f51608e3f4c0cb48aed7b16f70'
-    oldFile: !uuid '18f01ac0573745273183107f19cf60b8c0440854'
-  /Web/src/api-services/models/tenant-menu-input.ts:
-    newFile: !uuid 'e303a448969a378cdc82b646c44c3e15ebd754a0'
-    oldFile: !uuid '365f89f300501f1a6ceb2a540df9a7c14719ee27'
-  /Web/src/api-services/models/tenant-type-enum.ts:
-    newFile: !uuid '232842fbeb5b21a4819b9eded2c9ee80ffc9f5df'
-    oldFile: !uuid 'd35ccad3e584329d09678538027e7bde0f1130dc'
-  /Web/src/api-services/models/update-dict-type-input.ts:
-    newFile: !uuid 'f79c7f9ca4fcaee64af4099bd286e1dc777e27e9'
-    oldFile: !uuid '46a06ca3d6f8f50d2cde141ed0890932e2a184a2'
-  /Web/src/api-services/models/update-file-provider-input.ts:
-    newFile: !uuid '704c777de3fb1b747f524424eccd62acd8bc5e4c'
-    oldFile: null
-  /Web/src/api-services/models/update-menu-input.ts:
-    newFile: !uuid 'f02288c48f889a0506b8f465189e70bc0cc02a8d'
-    oldFile: !uuid '3127a06633ab7a177ae4384a67c58db1281878e6'
-  /Web/src/api-services/models/update-sys-ldap-input.ts:
-    newFile: !uuid '50393be8f70a4a22dc86bb3869168da2a88d69f3'
-    oldFile: !uuid 'd02d72e4ad57049c1978cbd62d03eb3a26fe1f96'
-  /Web/src/api-services/models/update-user-input.ts:
-    newFile: !uuid '6e7dda57f55b0627ec0be4ad0befa7f6debf5fe9'
-    oldFile: !uuid '903fd2142fb269e22e6b561cd41dd522bdc16b00'
-  /Web/src/api-services/models/user-output.ts:
-    newFile: !uuid '1a5c06e6e3d10b6c10435880dde29f71962a597b'
-    oldFile: !uuid '5d2253c7bb0fe6e269034fac8499d9b4358b50cb'
-gitCommitId: !uuid 'e422f983182389af14d052b53b7d9b503329262a'
+  /Admin.NET:
+    newFile: !uuid 'ba221fdadf2885629eacdb4cf6c25e38e416b3fe'
+    oldFile: !uuid '6981e29012f671cb911d3e20f7f9e282dacebb12'
+  /Admin.NET/Admin.NET.Core:
+    newFile: !uuid '2ca64c91b4e507ed5e80e304d9168120efa2733e'
+    oldFile: !uuid '7b32de61b8e216569dae4153a0176e0c4a1ad69b'
+  /Admin.NET/Admin.NET.Core/Service:
+    newFile: !uuid '6660d2f5d03da57fc44602ff932e36f5c4858b75'
+    oldFile: !uuid '72a1433639f8871f1ba1f5239e3c1e30aefb7f3f'
+  /Admin.NET/Admin.NET.Core/Service/Menu:
+    newFile: !uuid '347f318aa23b36dd68f4bfa3dcc3695bdfc1b304'
+    oldFile: !uuid '0ee6da44f079e2f50c367a016223c58f09400ba6'
+  /Admin.NET/Admin.NET.Core/Service/Menu/SysMenuService.cs:
+    newFile: !uuid 'cac5b9e51f41366832a6623357563065b3354705'
+    oldFile: !uuid '17510f45b43bb29211b8fbc947711a3eb2cc7f17'
+gitCommitId: !uuid '3a7de2395e437bf6579866cc8b209c8ead8ec8e1'
 renames: {
   }
-revisionId: 3061
+revisionId: 3062
