@@ -2,19 +2,82 @@
 branches: {
   }
 fileChange:
+  /.gitignore:
+    newFile: !uuid 'a87616a0dfe30233071e2f53852db60b6a9a66d7'
+    oldFile: !uuid 'f68adaee004bb1dcb011ac05686b15d148fe273d'
   /Admin.NET:
-    newFile: !uuid '0c07c695dfab0ba41ed08edf905f7cd4c3824d88'
-    oldFile: !uuid '53b919614991a085b80549d266dad8f916a4e24f'
+    newFile: !uuid 'f5980ad56975a566833f33817fadd4f2378f05cc'
+    oldFile: !uuid '0c07c695dfab0ba41ed08edf905f7cd4c3824d88'
   /Admin.NET/Admin.NET.Core:
-    newFile: !uuid '9edf49a31ab9458424e6c5451cebe18c4ea7a614'
-    oldFile: !uuid '3f34520f05c0874c72b990e884d04aa4d5aa278d'
-  /Admin.NET/Admin.NET.Core/SqlSugar:
-    newFile: !uuid '4ff8bac5087431a5d3527abc63719388406811e1'
-    oldFile: !uuid '4e3caeb17dca9ed03f7efdb6d512bac14cc7d09a'
-  /Admin.NET/Admin.NET.Core/SqlSugar/SqlSugarSetup.cs:
-    newFile: !uuid '2e6835992d0cbe29cc306643958b3c6d0679be2a'
-    oldFile: !uuid '1bb58db2518654c52de558abc4f8ec8c5cd1048e'
-gitCommitId: !uuid '77ee5943a26996c7d9874c1d7ab5f5974fa6a51f'
+    newFile: !uuid 'd0106a9385fd16bb4ffca9cda3fe90c76f275004'
+    oldFile: !uuid '9edf49a31ab9458424e6c5451cebe18c4ea7a614'
+  /Admin.NET/Admin.NET.Core/Admin.NET.Core.csproj:
+    newFile: !uuid 'e1ee3b26b509688d5140bd64206548a1a6ef6360'
+    oldFile: !uuid 'ff2c6ea12970734ad870159bad73efb35c1a0362'
+  /Admin.NET/Admin.NET.Core/Job:
+    newFile: !uuid '1b7ab24d99ead1c152d034ef8ebfc55d82ee9196'
+    oldFile: !uuid '5b68da3e61d7a81eb0d589b9036524a722530411'
+  /Admin.NET/Admin.NET.Core/Job/OnlineUserJob.cs:
+    newFile: !uuid '7c71e4e55029c5459bcadc05dc78698d7a564992'
+    oldFile: !uuid 'f29484029a8294502d523ac8b8c25ca4735b4b57'
+  /Admin.NET/Admin.NET.Core/Service:
+    newFile: !uuid 'f1284d28c4d366ebbb2a3762d2d59311ee2e00a7'
+    oldFile: !uuid '590edec2a82b1f54f921948cf4d5178df271be8e'
+  /Admin.NET/Admin.NET.Core/Service/Plugin:
+    newFile: !uuid '057f2547a8aa2d5716c0aa6637c7f03c5d2fef72'
+    oldFile: !uuid '56e54437768d262bf3175cf3ffd4eb2e27f72c90'
+  /Admin.NET/Admin.NET.Core/Service/Plugin/SysPluginService.cs:
+    newFile: !uuid '3a5c6ca0445194f16bd9093021126ef44ea5ecfc'
+    oldFile: !uuid '06694f137613d0b3442bd6428e38ca1c481b8993'
+  /Admin.NET/Admin.NET.Test:
+    newFile: !uuid '81fb007e9cbf7de554875fbb3ce87a4155b725ee'
+    oldFile: !uuid 'ff7e4ca9d9e0061283128f04a42d6311a033ce39'
+  /Admin.NET/Admin.NET.Test/Admin.NET.Test.csproj:
+    newFile: !uuid 'eb951830c81c81fe636f20adc3d4fda56ce24af0'
+    oldFile: !uuid 'c038bfffbe17ab6510f6ccbfe9232bd8c09b60fe'
+  /Admin.NET/Admin.NET.Test/BaseTest.cs:
+    newFile: !uuid '412a93698889a4a2435c0b0f3c943f540b1c4f93'
+    oldFile: !uuid '83148223ae46b7a3dd0cbf897ff52c53b544dceb'
+  /Admin.NET/Admin.NET.Web.Core:
+    newFile: !uuid '9d8e5f3a641be4d7210e5c14f7537f2bcdc0317b'
+    oldFile: !uuid '4267a67a67c5188f861e208f30a1e45b23c4a801'
+  /Admin.NET/Admin.NET.Web.Core/Admin.NET.Web.Core.csproj:
+    newFile: !uuid '9a5bf11007ee712501270c3a997cde2cb40c6290'
+    oldFile: !uuid '768cc039d14a8f4ccbd4c2b04609ab288a283885'
+  /Admin.NET/Admin.NET.sln:
+    newFile: !uuid '334b186e1cfe7d2ccaccef83467978610c72e4f1'
+    oldFile: !uuid '4753d70900c15c54ec2c1d900a0405a12be15924'
+  /Admin.NET/Plugins:
+    newFile: !uuid 'f27b23a828cb912c4813eecd498efb972f483cb5'
+    oldFile: !uuid '6b03432792d723b36533c3c7ec77bc066350fd36'
+  /Admin.NET/Plugins/Admin.NET.Plugin.ReZero:
+    newFile: !uuid '16daa24e088dbb57badf3258a3ba4a8a2aa46a76'
+    oldFile: !uuid '92abc73740bce06198dd19fbeb8660d0aa39c14e'
+  /Admin.NET/Plugins/Admin.NET.Plugin.ReZero/Admin.NET.Plugin.ReZero.csproj:
+    newFile: !uuid '1c8650fd3159200e3144504f25d12698a1b15d82'
+    oldFile: !uuid 'b66374be052ea1fd670717e88389f5d22f66989e'
+  /Web:
+    newFile: !uuid '7fca45c0fb9352b49ea0d9e92e64add3b41e2147'
+    oldFile: !uuid '30d3eeb33242f8c7c96d13d1152277b79cec19c7'
+  /Web/package.json:
+    newFile: !uuid 'debb693f7a7c3b1fc1e12f64a9d85bad95ebd27a'
+    oldFile: !uuid 'e1c20082bd8e7f5b315216f24151a28c38abc660'
+  /Web/src:
+    newFile: !uuid 'a587e875d1443235fd322e98511e371e2c14891c'
+    oldFile: !uuid 'b99abdde502c6189d21f361bdf4ca5075cf07990'
+  /Web/src/layout:
+    newFile: !uuid '541657fd0455ce2351677589f916e587eadcaab3'
+    oldFile: !uuid '6795a6939088a53a2498b55728fb954cec40d1c2'
+  /Web/src/layout/navBars:
+    newFile: !uuid 'ff1cd05f0105f83577ff0f97ad5d3262ba3501f6'
+    oldFile: !uuid '87f3ae1dbd8ccb18ae70b735e9b89599172af3b2'
+  /Web/src/layout/navBars/tagsView:
+    newFile: !uuid '230d56d3592c23c380da92f0b410616340173748'
+    oldFile: !uuid '6f493327082ec0211a912040e8bd5b8f7d67e4e0'
+  /Web/src/layout/navBars/tagsView/tagsView.vue:
+    newFile: !uuid '29c188c4b9edf3db5b42b1d6a069ddf0bd1d188c'
+    oldFile: !uuid '18fba1b457beda00498e42716e3b49e0a598f623'
+gitCommitId: !uuid 'ebee41179c16c01d52e814308e3bdb2afaece584'
 renames: {
   }
-revisionId: 3065
+revisionId: 3066
