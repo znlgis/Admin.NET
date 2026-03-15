@@ -3,18 +3,18 @@ branches: {
   }
 fileChange:
   /Admin.NET:
-    newFile: !uuid '53b919614991a085b80549d266dad8f916a4e24f'
-    oldFile: !uuid '675fefea350041bd466dcea40f51e3d783219957'
-  /Admin.NET/Admin.NET.Application:
-    newFile: !uuid 'aa71c7fdbb6dab15c644b9bf10e16dcde9f418c1'
-    oldFile: !uuid 'f89b15b9d3154204857bb1fd1c6df2ade9884dea'
-  /Admin.NET/Admin.NET.Application/Configuration:
-    newFile: !uuid 'b2e1c5f932009c252aefbc6f6cf492c9f79c62b7'
-    oldFile: !uuid '726e8d7ce3283563e2306f7b6e51cf47d5f8b0a8'
-  /Admin.NET/Admin.NET.Application/Configuration/Upload.json:
-    newFile: !uuid '85689e83ac59540c7333797c6536247e7e056ce1'
-    oldFile: !uuid 'd504fe7db82b84a1066de41195cfdfc25dc0b9a1'
-gitCommitId: !uuid 'db10de8ab49c37a793b8b3054b37d5473c5d1f51'
+    newFile: !uuid '0c07c695dfab0ba41ed08edf905f7cd4c3824d88'
+    oldFile: !uuid '53b919614991a085b80549d266dad8f916a4e24f'
+  /Admin.NET/Admin.NET.Core:
+    newFile: !uuid '9edf49a31ab9458424e6c5451cebe18c4ea7a614'
+    oldFile: !uuid '3f34520f05c0874c72b990e884d04aa4d5aa278d'
+  /Admin.NET/Admin.NET.Core/SqlSugar:
+    newFile: !uuid '4ff8bac5087431a5d3527abc63719388406811e1'
+    oldFile: !uuid '4e3caeb17dca9ed03f7efdb6d512bac14cc7d09a'
+  /Admin.NET/Admin.NET.Core/SqlSugar/SqlSugarSetup.cs:
+    newFile: !uuid '2e6835992d0cbe29cc306643958b3c6d0679be2a'
+    oldFile: !uuid '1bb58db2518654c52de558abc4f8ec8c5cd1048e'
+gitCommitId: !uuid '77ee5943a26996c7d9874c1d7ab5f5974fa6a51f'
 renames: {
   }
-revisionId: 3064
+revisionId: 3065
