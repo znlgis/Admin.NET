@@ -3,18 +3,21 @@ branches: {
   }
 fileChange:
   /Admin.NET:
-    newFile: !uuid '2c2d9386bbb7596e84629b400a5f271d29ce4be2'
-    oldFile: !uuid '7aa74169e1994bae00aad436a052aa07ea3ec82e'
+    newFile: !uuid '9f768189604b2d1e7d89e996df15356c8143e3f5'
+    oldFile: !uuid '2c2d9386bbb7596e84629b400a5f271d29ce4be2'
   /Admin.NET/Admin.NET.Core:
-    newFile: !uuid 'cd4da82e2b841ca2d7fa893a07e3d822a926a13c'
-    oldFile: !uuid '9990477a3b5ae949a74d0391f712c158388e57ae'
-  /Admin.NET/Admin.NET.Core/Entity:
-    newFile: !uuid '266eda34718b4934fa0966d2968c057b4fe94ef4'
-    oldFile: !uuid '80e2d9f1aa9d8160d23ab3fff35efd1fca1e2d99'
-  /Admin.NET/Admin.NET.Core/Entity/SysMenu.cs:
-    newFile: !uuid 'dc1820c1b8be0aebd7a8e4e5b4b1583269b57e10'
-    oldFile: !uuid '8c23ec8c07cd1ecfccd7b371257cf7b174f97ff9'
-gitCommitId: !uuid '00a0f24a69105805bd202737cf966b13bb1ec738'
+    newFile: !uuid '6421f884598c8a79bf21e31cd3c84187eaca6834'
+    oldFile: !uuid 'cd4da82e2b841ca2d7fa893a07e3d822a926a13c'
+  /Admin.NET/Admin.NET.Core/Service:
+    newFile: !uuid '07a8317dac8828ffc9763f21025e900a435a7e7d'
+    oldFile: !uuid 'f1284d28c4d366ebbb2a3762d2d59311ee2e00a7'
+  /Admin.NET/Admin.NET.Core/Service/Job:
+    newFile: !uuid 'dcb4f09448fb4b4340d881e86d4247bec95a05a1'
+    oldFile: !uuid 'c2b118cbd99947ad32614d6a761b7fc65836d533'
+  /Admin.NET/Admin.NET.Core/Service/Job/JobMonitor.cs:
+    newFile: !uuid '94111c25621afa3d1cd9ab1913e4228ff5db48a7'
+    oldFile: !uuid '3585ba8985d8b70eaf63b67c236c9e48691eae02'
+gitCommitId: !uuid 'feebb7de6b968f526a1ece67a3ce6660bcf5a93a'
 renames: {
   }
-revisionId: 3068
+revisionId: 3069
